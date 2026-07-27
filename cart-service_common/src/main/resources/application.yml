@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: cart-service
+  config:
+    import: optional:configserver:http://localhost:8086
+  profiles:
+    active: local
+  cloud:
+    config:
+      profile: local
+  messages:
+    basename: cart-service_common.cartConstant
+    encoding: UTF-8
